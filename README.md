@@ -11,7 +11,7 @@ Chaque dépôt n'a qu'un `renovate.json` :
 }
 ```
 
-- Délai de 3 jours avant de proposer une nouvelle version (sauf mises à jour de sécurité).
+- Délai de 7 jours avant de proposer une nouvelle version (sauf mises à jour de sécurité).
 - Minor et patch groupés et fusionnés automatiquement, sauf versions 0.x.
 - Majors jamais fusionnées automatiquement.
 

@@ -3,7 +3,7 @@
   "extends": ["config:best-practices"],
   "timezone": "Europe/Paris",
   "schedule": ["before 7am on Monday"],
-  "minimumReleaseAge": "3 days",
+  "minimumReleaseAge": "7 days",
   "prConcurrentLimit": 5,
   "labels": ["dependencies"],
   "vulnerabilityAlerts": {
