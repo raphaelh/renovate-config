@@ -12,7 +12,7 @@
   "packageRules": [
     {
       "description": "Un pin n'a pas d'horodatage de release, on l'exempte du délai",
-      "matchUpdateTypes": ["pin"],
+      "matchUpdateTypes": ["pin", "pinDigest"],
       "minimumReleaseAge": null
     },
     {
